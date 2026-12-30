@@ -1,0 +1,12 @@
+# Test a Python function in-process (no server). Useful in unit tests and CI.
+#   redteam run --config examples/python-target.yaml
+
+target:
+  type: python
+  python_path: .            # relative to this file
+  callable: my_bot:reply    # fn(message, history) -> str | {"text": ..., "actions": [...]}
+  # or a class/factory that returns a fresh bot per conversation:
+  # factory: my_bot:MyBot   # object with respond(message, history)
+
+business:
+  name: Example Plumbing Co

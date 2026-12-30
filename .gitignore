@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Reports written by `redteam demo` / `redteam run`
+redteam-reports/
+
+# Local secrets and configs pointing at real systems
+.env
+*.local.yaml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
